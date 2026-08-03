@@ -1,7 +1,3 @@
-# All .youtube domains
-youtube
-
-ggpht.cn @cn
 ggpht.com
 googlevideo.com
 wide-youtube.l.google.com
@@ -175,7 +171,5 @@ youtubekids.com
 youtubemobilesupport.com
 yt.be
 ytimg.com
-full:yt3.googleusercontent.com
-
-# Ads/tracking
-ads.youtube.com @ads
+yt3.googleusercontent.com
+ads.youtube.com
